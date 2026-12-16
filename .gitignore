@@ -22,6 +22,11 @@ venv/
 data/
 组员开发包/
 扩展资料包/
+气象与卫星源文件包/
+ZC-SF-source/
+source-download/
+satellite-futures-benchmark-*zc-sf-source-*/
+ZC-SF-source.zip.*
 ZC-SF-dev/
 ZC-SF-extra/
 satellite-futures-benchmark-*zc-sf-extra-*/
