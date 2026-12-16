@@ -6,11 +6,11 @@
 
 ## 第一次使用
 
-有仓库权限的组员登录 GitHub，直接点击下表的下载链接。普通开发只需 **ZC-SF-dev.zip**，也可在[组内发行页](https://github.com/bubblewy/satellite-futures-benchmark/releases/tag/data-2026.12-v2)下方的 **Assets** 找到。主分支源码包不含这两份数据。
+普通开发只需 **ZC-SF-dev.zip**。已克隆当前主分支的组员直接解压 `datasets/ZC-SF-dev.zip`。没有克隆仓库时，请用有权限的 GitHub 账号登录，打开下方的主包文件页，点击 **Download raw file**。也可从[组内发行页](https://github.com/bubblewy/satellite-futures-benchmark/releases/tag/data-2026.12-v2)的 **Assets** 下载同一文件。
 
 | 选择 | 适合做什么 |
 |---|---|
-| [组员开发包 · 1.21 MB](https://github.com/bubblewy/satellite-futures-benchmark/releases/download/data-2026.12-v2/ZC-SF-dev.zip) | 按季度读取动力煤、硅铁的行情、天气、基本面或产业变量，以及硅铁卫星特征。内含 20 日窗口、开发标签、划分和中文示例 |
+| [组员开发包 · 1.21 MB](datasets/ZC-SF-dev.zip) | 按季度读取动力煤、硅铁的行情、天气、基本面或产业变量，以及硅铁卫星特征。内含 20 日窗口、开发标签、划分和中文示例 |
 | [扩展资料包 · 约 50 MB](https://github.com/bubblewy/satellite-futures-benchmark/archive/refs/heads/codex/zc-sf-extra-2026.12-v2.zip) | 追溯逐合约记录和早期实验，研究气象网格、卫星像元与区域掩膜。解压后在含 `parts` 的目录运行一次 `python3 -B 取出扩展资料.py`。读取数组另需 NumPy |
 
 解压主包后进入含 `试读数据.py` 的组员开发包文件夹，用 Python 3.9 或更高版本运行以下命令。只读本地文件，无需行情账户或第三方库。

@@ -47,6 +47,7 @@ predictions.csv
 *.tif
 *.tiff
 *.zip
+!datasets/ZC-SF-dev.zip
 *.gz
 *.mp3
 *.wav

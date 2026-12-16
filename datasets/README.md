@@ -6,11 +6,13 @@
 
 | 下载 | 大小 | 内容 |
 |---|---:|---|
-| [组员开发包 · ZC-SF-dev.zip](https://github.com/bubblewy/satellite-futures-benchmark/releases/download/data-2026.12-v2/ZC-SF-dev.zip) | 1.21 MB | 25 个文件。已对齐的日特征、同合约 20 日窗口、开发标签、季度划分、时点表、中文字典、读取函数和示例 |
+| [组员开发包 · ZC-SF-dev.zip](ZC-SF-dev.zip) · [从发行页下载](https://github.com/bubblewy/satellite-futures-benchmark/releases/download/data-2026.12-v2/ZC-SF-dev.zip) | 1.21 MB | 25 个文件。已对齐的日特征、同合约 20 日窗口、开发标签、季度划分、时点表、中文字典、读取函数和示例 |
 | [下载扩展资料包](https://github.com/bubblewy/satellite-futures-benchmark/archive/refs/heads/codex/zc-sf-extra-2026.12-v2.zip) | 约 50 MB | 一个版本 ZIP。取出后有 130 个文件，含逐合约行情、24／90／396 列旧窗口、40 项基本面、气象网格、三厂区卫星裁片与掩膜、产业专题等 |
 | [下载校验文件](https://github.com/bubblewy/satellite-futures-benchmark/releases/download/data-2026.12-v2/SHA256SUMS.txt) | SHA-256 | 逐个比对下载得到的完整 ZIP，也可[在线查看校验值](SHA256SUMS.txt) |
 
-主包与校验文件放在私有仓库的 **Releases → Assets**。扩展包放在[同仓库的专用数据分支](https://github.com/bubblewy/satellite-futures-benchmark/tree/codex/zc-sf-extra-2026.12-v2)，从上表直接下载即可。主分支的 Download ZIP 和发行页的 Source code 只含源码与说明。若出现 404，请先确认 GitHub 账号已登录且有仓库权限。
+**主包已随当前主分支提供。** 克隆后进入 `datasets` 目录就能看到 ZIP 和校验表。网页下载时，打开主包文件页，点击 **Download raw file**（向下箭头）。私有发行页 **Assets** 也提供相同的 ZIP 和校验值。若其中一个下载地址被浏览器拦截，可用另一个入口，无需修改浏览器安全设置。
+
+扩展包放在[同仓库的专用数据分支](https://github.com/bubblewy/satellite-futures-benchmark/tree/codex/zc-sf-extra-2026.12-v2)，从上表直接下载即可。发行页自动生成的 Source code 保存的是当时的代码快照。若出现 404，请先确认 GitHub 账号已登录且有仓库权限。
 
 ## 第一次使用
 
