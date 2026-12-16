@@ -20,6 +20,13 @@ venv/
 *.token
 # Data, generated predictions, labels, checkpoints and personal notes
 data/
+组员开发包/
+扩展资料包/
+ZC-SF-dev/
+ZC-SF-extra/
+satellite-futures-benchmark-*zc-sf-extra-*/
+extra-download/
+ZC-SF-extra.zip.*
 raw/
 private/
 local/
