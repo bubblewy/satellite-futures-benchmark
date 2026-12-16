@@ -1,17 +1,27 @@
-# 扩展资料包｜只需运行一次
+# 扩展资料包　·　2026.12-v2.1
 
-组内历史开发版 2026.12-v2 · 仅供获授权人员按数据来源许可开展研究。
+这里是组内数据专用分支。日常开发请使用 [main](https://github.com/bubblewy/satellite-futures-benchmark/tree/main)。只需获取这个包时，可点击[下载本分支 ZIP](https://github.com/bubblewy/satellite-futures-benchmark/archive/refs/heads/codex/zc-sf-extra-2026.12-v2.1.zip)，也可在本页选择 **Code → Download ZIP**。请使用已有仓库权限的 GitHub 账号。
 
-为方便下载，GitHub 在一个压缩包中保存 14 个数据片段和一个离线脚本。请保留 `parts` 的文件名与目录结构，无需逐个操作。
+## 取出文件
 
-1. 将下载的整个 ZIP 解压。打开能看到 `取出扩展资料.py` 和 `parts` 的文件夹。
-2. 在该文件夹打开终端，运行 `python3 -B 取出扩展资料.py`。Windows 也可以运行 `py -3 -B 取出扩展资料.py`。需要 Python 3.9 或更高版本。
-3. 上一级目录会出现完整的 `ZC-SF-extra.zip` 和已经解压的 `扩展资料包` 文件夹。若要放到另一个已知目录，给命令追加带引号的目标路径即可。
-4. 在扩展资料包中打开 `先读我.md`，运行 `python3 -B 检查扩展.py`。查旧表、核对完整性只需标准库。试读数组和卫星像元另需 NumPy。
-5. 需要与主要开发样本对齐时，把 `组员开发包` 与 `扩展资料包` 两个中文目录放到同一级，在扩展资料包内执行 `python3 -B 与主包对齐.py`。
+1. 解压下载的外层 ZIP，进入同时含有 `取出扩展资料.py`、`SHA256SUMS.txt` 和 `parts` 的文件夹。建议预留 250 MB 空间。三者请放在一起，无需逐段下载或安装第三方库。
+2. 在这个文件夹打开终端，使用 Python 3.9 或更高版本执行下面的命令。Windows 可将 `python3` 换成 `py -3`。
 
-脚本只操作本地文件。它逐段校验，再对完整 ZIP 核对 SHA-256 和 CRC。发现不同版本的同名文件时会停止，不会覆盖。下载记录和使用说明见[中文指南](https://github.com/bubblewy/satellite-futures-benchmark/tree/main/datasets)。
+```sh
+python3 -B 取出扩展资料.py
+```
 
-还原出来的 ZIP 共 49,864,517 字节，内含 130 份文件。完整指纹如下。
+脚本核对 14 段，在上一级目录生成完整的 `ZC-SF-extra.zip` 和已解压的 `扩展资料包` 文件夹。想换目录时可在命令末尾加 `--output "../研究数据"`。遇到同名且内容不同的旧文件时会停止，不会覆盖。保留你自己的代码和数据。
 
-    fa53d8f23f2fe18aee5be4f0ab7a210dcf218cca0f13c89fbedfcd0937b84ded  ZC-SF-extra.zip
+3. 进入生成的 `扩展资料包` 目录，先看 `先读我.md`，再运行 `python3 -B 检查扩展.py`。文件数应为 130。所有命令都在本地执行，不会发起行情请求或启动训练。
+
+保留 121 个数据文件和配套索引、说明与脚本。跨包对照时把组员开发包放在同一父目录，运行 `python3 -B 与主包对齐.py`。数组试读需 NumPy。
+
+## 完整包校验
+
+- 还原后的 `ZC-SF-extra.zip` 为 49,865,328 字节，解压内容为 53,534,549 字节。
+- SHA-256 为 `0cb298e1041ec77809badeecb012bc9bbb1ea14a100c10894c50d7e8b272258d`。这是还原后的 ZIP 指纹。网页下载的外层 ZIP 含分段与脚本，大小和指纹会不同。
+
+[三包下载与使用说明](https://github.com/bubblewy/satellite-futures-benchmark/tree/main/datasets) · [数据使用范围](https://github.com/bubblewy/satellite-futures-benchmark/blob/main/docs/data-use.md)
+
+只供获授权的组员按来源许可范围研究使用。请勿公开转发、在本分支开发或将此分支合并到主分支。
