@@ -4,7 +4,7 @@
 
 观测、起报、交付时间怎样对齐？遥感代理能代表哪些地面活动？
 
-共 9 篇，其中 2 篇可在本目录打开。
+共 9 篇，其中 3 篇可在本目录打开。
 
 | 论文 | 研究资料 | 可以借鉴的实验 |
 |---|---|---|
@@ -100,7 +100,7 @@ Yang、Ai、Arkolakis · NatCommun 2026 · 领域专题期刊 · 期刊版 · �
 
 [出版页](https://doi.org/10.1038/s41467-026-78786-1) · [代码](https://github.com/geospatial-economic-measurement/steel)
 
-检索文件名 `SteelProduction -NatCommun2026.pdf`。本目录仅收录链接。
+[SteelProduction -NatCommun2026.pdf](SteelProduction%20-NatCommun2026.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [署名与版本](../ATTRIBUTION.md)
 
 ## EyeInTheSky
 

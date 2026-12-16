@@ -4,7 +4,7 @@
 
 哪些变量在预测时已经可见？怎样利用它们预测多个期限的价格？
 
-共 4 篇，其中 1 篇可在本目录打开。
+共 4 篇，其中 2 篇可在本目录打开。
 
 | 论文 | 研究资料 | 可以借鉴的实验 |
 |---|---|---|
@@ -35,7 +35,7 @@ Wang 等 · NeurIPS 2024 · CCF A 类会议主会 · 作者版 arXiv v4 · 原�
 
 [出版页](https://proceedings.neurips.cc/paper_files/paper/2024/hash/0113ef4642264adc2e6924a3cbbdf532-Abstract-Conference.html) · [作者版或机构入口](https://arxiv.org/abs/2402.19072v4) · [代码](https://github.com/thuml/TimeXer)
 
-检索文件名 `TimeXer -NeurIPS2024.pdf`。本目录仅收录链接。
+[TimeXer -NeurIPS2024.pdf](TimeXer%20-NeurIPS2024.pdf) · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) · [署名与版本](../ATTRIBUTION.md)
 
 ## DAG
 
