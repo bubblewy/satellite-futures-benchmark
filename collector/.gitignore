@@ -1,0 +1,13 @@
+.venv/
+.private/
+__pycache__/
+*.py[cod]
+.*.log
+.env*
+.coverage
+*.db*
+*.sqlite*
+.pytest_cache/
+.ruff_cache/
+.venv-tq/
+.venv-sf/

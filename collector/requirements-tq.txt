@@ -1,0 +1,5 @@
+tqsdk==3.10.6
+tqsdk-ctpse==1.2.1
+tqsdk-sm==1.0.5
+numpy==2.3.5
+pandas==2.2.3

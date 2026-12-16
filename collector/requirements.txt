@@ -1,0 +1,8 @@
+eccodes==2.50.1
+eccodeslib==2.50.0.34
+eckitlib==2.5.0.34
+numpy==2.3.5
+pyproj==3.8.0
+tifffile==2026.12.12
+h5py==3.16.0
+openpyxl==3.1.5

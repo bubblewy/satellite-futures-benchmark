@@ -1,0 +1,5 @@
+task_id,sample_id,horizon_td,y_true_cny_t,close_cny_t
+toy-v1,sim01,1,102,100
+toy-v1,sim02,1,109,110
+toy-v1,sim01,5,108,100
+toy-v1,sim02,5,106,110
