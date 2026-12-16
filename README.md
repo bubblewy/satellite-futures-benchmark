@@ -6,7 +6,16 @@
 
 ## 第一次使用
 
-普通开发只需 **ZC-SF-dev.zip**。已克隆当前主分支的组员直接解压 `datasets/ZC-SF-dev.zip`。没有克隆仓库时，请用有权限的 GitHub 账号登录，打开下方的主包文件页，点击 **Download raw file**。也可从[组内发行页](https://github.com/bubblewy/satellite-futures-benchmark/releases/tag/data-2026.12-v2)的 **Assets** 下载同一文件。
+普通开发只需 **组员开发包**。需要原始网格、卫星像元或复查旧实验时，再取扩展资料。请使用已获仓库权限的账号。
+
+**已经完整克隆仓库**　进入根目录，用 Python 3.9 或更新版本执行以下两行。第一行默认只取主包，想一次取出两包就改成 `python3 -B datasets/取出数据.py --all`。取数和试读都在离线状态下完成，不切分支、不训练。
+
+```sh
+python3 -B datasets/取出数据.py
+python3 -B "data/组员开发包/试读数据.py"
+```
+
+**只通过网页下载**　主包文件页点击 **Download raw file**（向下箭头），也可从[组内发行页](https://github.com/bubblewy/satellite-futures-benchmark/releases/tag/data-2026.12-v2)的 **Assets** 下载同一文件。详细操作见[中文指南](datasets/README.md)。
 
 | 选择 | 适合做什么 |
 |---|---|
