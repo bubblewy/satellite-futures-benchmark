@@ -62,10 +62,6 @@ predictions.csv
 *.docx
 *.html
 *.csv
-!examples/settlement/features.csv
-!examples/settlement/reference.csv
-!examples/settlement/example_predictions.csv
-!experiments/summary.csv
 !papers/index.csv
 *.pdf
 !papers/*/*.pdf

@@ -1,10 +1,8 @@
-# 收录原文的署名与许可
+# 原文署名与许可
 
-[论文目录](README.md) · [书目及 SHA-256](index.csv)
+[论文目录](README.md) · [书目与 SHA-256](index.csv)
 
-PDF 为原文件逐字节副本，仅更改文件名。作者、出版信息、版权声明与第三方材料说明保留在原文中。下表另附正式文章入口和对应版本的许可依据。
-
-本组用途为非商业学术研究。标有 NC 的版本按非商业条件使用，标有 ND 的版本仅分发未经改动的原文。复用时保留署名、原文来源和许可链接，并遵照原文中另行标注的材料限制。
+随库的 11 份 PDF 只改了文件名。引用时保留作者、出处和许可链接。标有 NC 的限非商业使用，标有 ND 的只分发未改动的原文。第三方材料按原文标注使用。
 
 | 论文及原文 | 作者或首作者 | 出版记录 | 版本依据 | 许可 |
 |---|---|---|---|---|
@@ -20,4 +18,4 @@ PDF 为原文件逐字节副本，仅更改文件名。作者、出版信息、�
 | [TFB: Towards Comprehensive and Fair Benchmarking of Time Series Forecasting Methods](05-evaluation/TFB%20-PVLDB2024.pdf) | Qiu 等 | [PVLDB 2024](https://doi.org/10.14778/3665844.3665863) | 论文首页版权说明 | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
 | [WILDS: A Benchmark of in-the-Wild Distribution Shifts](05-evaluation/WILDS%20-ICML2021.pdf) | Koh et al. | [ICML 2021](https://proceedings.mlr.press/v139/koh21a.html) | [PMLR 出版协议](https://proceedings.mlr.press/pmlr-license-agreement.html) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
-索引中标为 link 的文献未随库提供 PDF。研究代码、数据、期刊稿和预印本可能采用不同条款。各项许可只适用于相应作品和版本。
+论文、预印本、代码和数据的许可可能不同，使用时分别核对。
