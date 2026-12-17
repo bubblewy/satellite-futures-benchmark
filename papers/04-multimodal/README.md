@@ -1,6 +1,6 @@
 # 多模态与信息增量
 
-[论文目录](../README.md) · [完整书目](../index.csv) · [PDF 署名与许可](../ATTRIBUTION.md)
+[论文目录](../README.md) · [完整书目](../index.csv)
 
 ## PID-BATCH
 

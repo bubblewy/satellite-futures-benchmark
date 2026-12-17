@@ -1,6 +1,6 @@
 # 时序预测与外生变量
 
-[论文目录](../README.md) · [完整书目](../index.csv) · [PDF 署名与许可](../ATTRIBUTION.md)
+[论文目录](../README.md) · [完整书目](../index.csv)
 
 ## DoubleAdapt
 

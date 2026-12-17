@@ -41,8 +41,6 @@ Mac 上双击 `开始公开采集.command`，保留终端窗口。双击 `查看
 
 ## 天勤只读验证
 
-交易时段双击 `天勤只读验证.command`，在本机登录[快期账户](https://doc.shinnytech.com/tqsdk/latest/usage/shinny_account.html)。首条快照后还要收到至少两条时间递增的有效更新，才算通过。目前只验证了收盘快照。
+交易时段双击 `天勤只读验证.command`，登录[快期账户](https://doc.shinnytech.com/tqsdk/latest/usage/shinny_account.html)。脚本订阅硅铁行情，收到首条快照后，再检查是否有至少两条时间递增的有效更新。结果见 `.private/tq/check.json`。
 
-脚本只订阅硅铁行情，不下单，不保存密码和原始报价。状态见 `.private/tq/check.json`。长期留存和共享前先核实账户权限。不要提交 `.private/`。
-
-Contains modified Copernicus Sentinel data [2026].
+目前我只读到了收盘快照，盘中推送还没验证。

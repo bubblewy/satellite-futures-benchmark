@@ -12,4 +12,4 @@
 
 PDF 按论文简称、会议或期刊和年份命名，如 `TimeXer -NeurIPS2024.pdf`。索引里的 `related_experiment` 沿用[早期实验编号](https://github.com/bubblewy/satellite-futures-benchmark/blob/data-2026.12-v2.1/experiments/README.md)。
 
-[CCF A 类与相关专轨](ccf.md) · [原文署名与许可](ATTRIBUTION.md)
+[CCF A 类与相关专轨](ccf.md)
