@@ -2,3 +2,6 @@
 *.pdf binary
 *.csv text eol=lf
 *.command text eol=lf
+*.zip binary
+datasets/SHA256SUMS.txt text eol=lf
+datasets/*.py text eol=lf

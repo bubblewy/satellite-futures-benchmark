@@ -6,30 +6,28 @@
 
 ## 第一次使用
 
-普通开发只需 **组员开发包**。需要原始网格、卫星像元或复查旧实验时，再取扩展资料。请使用已获仓库权限的账号。
+**历史开发版 2026.12-v2.1** 覆盖动力煤 929 个和硅铁 908 个交易日起点。查看行情、标签和已经对齐的气象、产业或光谱特征，只需组员开发包。请用获准访问本仓库的账号。
 
-**已经完整克隆仓库**　进入根目录，用 Python 3.9 或更新版本执行以下两行。第一行默认只取主包，想一次取出两包就改成 `python3 -B datasets/取出数据.py --all`。取数和试读都在离线状态下完成，不切分支、不训练。
+| 需要的资料 | 下载 | 适合做什么 |
+|---|---|---|
+| 组员开发包 · 1.21 MB | [完整包](https://github.com/bubblewy/satellite-futures-benchmark/releases/download/data-2026.12-v2.1/ZC-SF-dev.zip) · [仓库备份](datasets/ZC-SF-dev.zip) | 查看交易日起点、历史输入、标签、季度划分和 20 日窗口 |
+| 扩展资料包 · 49.87 MB | [完整包](https://github.com/bubblewy/satellite-futures-benchmark/releases/download/data-2026.12-v2.1/ZC-SF-extra.zip) · [分支 ZIP](https://github.com/bubblewy/satellite-futures-benchmark/archive/refs/heads/codex/zc-sf-extra-2026.12-v2.1.zip) | 追溯早期窗口、逐合约记录、原有网格、裁片与掩膜 |
+| 气象与卫星源文件包 · 603.17 MB | [分支 ZIP](https://github.com/bubblewy/satellite-futures-benchmark/archive/refs/heads/codex/zc-sf-source-2026.12-v2.1.zip) | 更换区域、查气象预报、读三厂像元、核对交易日用图 |
+
+**网页下载**　登录获授权的 GitHub 账号，选上表的完整包，解压到同一目录。在该目录运行 `python3 -B "组员开发包/试读数据.py"` 即可验证读数。分支 ZIP 需先解压外层，在含 `parts` 的目录运行随附的 `取出扩展资料.py` 或 `取出气象与卫星.py`。无需手动拼接。
+
+[详细中文步骤和校验值](datasets/README.md) · [气象与卫星的选区示例](datasets/气象与卫星.md) · [本版发行说明](https://github.com/bubblewy/satellite-futures-benchmark/releases/tag/data-2026.12-v2.1)
+
+**用 Git 的组员**　已完整克隆并取得两个数据分支时，在仓库根目录执行下面两行。第一条默认仅取主包，需要三包时改用 `python3 -B datasets/取出数据.py --all`。只需扩展或源文件时可用 `--extra` 或 `--source` 追加相应包。已解压旧版的同学可用 `--output data/2026.12-v2.1` 另存。
 
 ```sh
 python3 -B datasets/取出数据.py
 python3 -B "data/组员开发包/试读数据.py"
 ```
 
-**只通过网页下载**　主包文件页点击 **Download raw file**（向下箭头），也可从[组内发行页](https://github.com/bubblewy/satellite-futures-benchmark/releases/tag/data-2026.12-v2)的 **Assets** 下载同一文件。详细操作见[中文指南](datasets/README.md)。
+首次下载只要主包，建议按[轻量克隆步骤](datasets/README.md#只取主包)操作，避免随完整克隆取回大包。使用 Python 3.9 或更新版本即可离线取数与基础试读，不用行情账号或 GPU。试读后运行 `python3 -B "data/组员开发包/检查数据.py"` 可核对 236 组划分。
 
-| 选择 | 适合做什么 |
-|---|---|
-| [组员开发包 · 1.21 MB](datasets/ZC-SF-dev.zip) | 按季度读取动力煤、硅铁的行情、天气、基本面或产业变量，以及硅铁卫星特征。内含 20 日窗口、开发标签、划分和中文示例 |
-| [扩展资料包 · 约 50 MB](https://github.com/bubblewy/satellite-futures-benchmark/archive/refs/heads/codex/zc-sf-extra-2026.12-v2.zip) | 追溯逐合约记录和早期实验，研究气象网格、卫星像元与区域掩膜。解压后在含 `parts` 的目录运行一次 `python3 -B 取出扩展资料.py`。读取数组另需 NumPy |
-
-解压主包后进入含 `试读数据.py` 的组员开发包文件夹，用 Python 3.9 或更高版本运行以下命令。只读本地文件，无需行情账户或第三方库。
-
-```sh
-python3 -B 试读数据.py
-python3 -B 检查数据.py
-```
-
-预期读到动力煤 929 个起点、硅铁 908 个起点，共 236 组划分。详见[中文指南、校验值和扩展示例](datasets/README.md)。请同时查看[数据可用时间和使用范围](docs/data-use.md)。
+本版更正硅铁第五产区 `SX` 为陕西榆林府谷附近，原数据值与划分不变。交易日可能沿用较早的卫星观测，请按[数据可用时间与使用范围](docs/data-use.md)使用。
 
 ## 用虚构数据了解提交格式
 
